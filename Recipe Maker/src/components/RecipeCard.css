@@ -1,0 +1,135 @@
+.recipe-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: 0 10px 30px var(--shadow);
+    transition: all var(--transition-normal);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.recipe-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 107, 53, 0.1), transparent);
+    transition: left 0.5s;
+}
+
+.recipe-card:hover::before {
+    left: 100%;
+}
+
+.recipe-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(255, 107, 53, 0.2);
+}
+
+.recipe-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.recipe-icon {
+    font-size: 3rem;
+    animation: bounceIn 0.6s ease-out;
+}
+
+.save-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+    padding: 0.5rem;
+}
+
+.save-btn:hover {
+    transform: scale(1.2);
+}
+
+.save-btn.saved {
+    animation: pulse 0.3s ease-out;
+}
+
+.recipe-card-title {
+    font-size: 1.3rem;
+    color: var(--dark);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+    min-height: 2.8rem;
+}
+
+.recipe-card-info {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.info-icon {
+    font-size: 1.1rem;
+}
+
+.missing-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #FFE5E5, #FFB3B3);
+    color: var(--accent);
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.view-recipe-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.view-recipe-btn:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+}
+
+/* Animation delays for staggered effect */
+.recipe-card:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.recipe-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.recipe-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.recipe-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.recipe-card:nth-child(5) {
+    animation-delay: 0.4s;
+}

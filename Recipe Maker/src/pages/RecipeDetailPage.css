@@ -1,0 +1,264 @@
+.recipe-detail-page {
+    min-height: 100vh;
+    padding: 2rem 0;
+    background: linear-gradient(135deg, #FFF8F0 0%, #FFE5D9 100%);
+}
+
+.back-btn {
+    background: white;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    padding: 0.8rem 1.5rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    margin-bottom: 2rem;
+}
+
+.back-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateX(-5px);
+}
+
+.recipe-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    animation: fadeIn 0.6s ease-out;
+}
+
+.recipe-icon-large {
+    font-size: 6rem;
+    margin-bottom: 1rem;
+    animation: bounceIn 0.8s ease-out;
+}
+
+.recipe-title-large {
+    font-size: 2.5rem;
+    color: var(--dark);
+    line-height: 1.3;
+}
+
+.recipe-content {
+    display: grid;
+    gap: 2rem;
+}
+
+.recipe-section {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 30px var(--shadow);
+    animation: slideInLeft 0.6s ease-out;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.8rem;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid var(--primary);
+}
+
+.section-icon {
+    font-size: 2rem;
+}
+
+/* Ingredients */
+.ingredients-list {
+    display: grid;
+    gap: 0.8rem;
+}
+
+.ingredient-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #FFF8F0;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.ingredient-item:hover {
+    background: #FFE5D9;
+    transform: translateX(5px);
+}
+
+.ingredient-item.checked {
+    background: #E8F5E9;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.checkbox {
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--primary);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: var(--success);
+    flex-shrink: 0;
+}
+
+.ingredient-item.checked .checkbox {
+    background: var(--success);
+    border-color: var(--success);
+    color: white;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+    width: 100%;
+    height: 12px;
+    background: #E0E0E0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    transition: width 0.5s ease;
+    border-radius: 10px;
+}
+
+.progress-text {
+    text-align: center;
+    color: #666;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* Steps */
+.steps-list {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.step-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #F5F5F5;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    border: 3px solid transparent;
+}
+
+.step-item:hover {
+    background: #FFF8F0;
+}
+
+.step-item.active {
+    background: linear-gradient(135deg, #FFF8F0, #FFE5D9);
+    border-color: var(--primary);
+    box-shadow: 0 5px 20px rgba(255, 107, 53, 0.2);
+}
+
+.step-item.completed {
+    opacity: 0.6;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.step-item.completed .step-number {
+    background: var(--success);
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content p {
+    line-height: 1.6;
+    color: var(--dark);
+}
+
+.step-navigation {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.step-navigation .btn {
+    flex: 1;
+    max-width: 200px;
+}
+
+.step-navigation .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Missing Items */
+.missing-section {
+    background: linear-gradient(135deg, #FFE5E5, #FFB3B3);
+}
+
+.missing-items-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.missing-item {
+    background: white;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    text-align: center;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.no-recipe {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.no-recipe h2 {
+    font-size: 2rem;
+    color: var(--dark);
+    margin-bottom: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .recipe-title-large {
+        font-size: 1.8rem;
+    }
+
+    .section-heading {
+        font-size: 1.5rem;
+    }
+
+    .step-navigation {
+        flex-direction: column;
+    }
+
+    .step-navigation .btn {
+        max-width: 100%;
+    }
+}

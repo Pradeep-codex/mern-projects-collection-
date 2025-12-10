@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background: #050816;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+}
+
+:root {
+  --primary: #00f0ff;
+  --primary-color: #00f0ff;
+  --secondary: #7b2ff7;
+  --secondary-color: #7b2ff7;
+  --accent: #ff006e;
+  --accent-color: #ff006e;
+  --gold: #ffd700;
+  --gold-color: #ffd700;
+  --dark-bg: #050816;
+  --card-bg: #0f1729;
+  --card-border: #1a2332;
+  --text-light: #ffffff;
+  --text-secondary: #b8c5d6;
+  --text-dim: #6b7b8e;
+  --success-color: #00ff88;
+  --warning-color: #ffb800;
+  --danger-color: #ff0055;
+  --glow-primary: rgba(0, 240, 255, 0.3);
+  --glow-secondary: rgba(123, 47, 247, 0.3);
+  --glow-accent: rgba(255, 0, 110, 0.3);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+button:active {
+  transform: translateY(-1px);
+}
+
+input {
+  outline: none;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark-bg);
+  border-left: 1px solid var(--card-border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--primary-color), var(--secondary-color));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--secondary-color), var(--accent-color));
+}
+
+/* Selection */
+::selection {
+  background: var(--primary-color);
+  color: var(--dark-bg);
+}
